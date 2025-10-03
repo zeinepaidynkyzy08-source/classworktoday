@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: white;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+.nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 2rem;
+}
+
+.nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav ul li {
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.nav ul li.active {
+  border-bottom: 2px solid white;
+  opacity: 1;
+}
+
+.nav ul li span {
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.crew-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8rem 6rem 2rem;
+}
+
+.text-content {
+  max-width: 500px;
+}
+
+.text-content h3 {
+  font-size: 16px;
+  letter-spacing: 3px;
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+
+.text-content h4 {
+  font-size: 20px;
+  color: #bbb;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.text-content h1 {
+  font-size: 48px;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 2rem;
+}
+
+.pagination {
+  display: flex;
+  gap: 1rem;
+}
+
+.pagination .dot {
+  width: 10px;
+  height: 10px;
+  background: #666;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.pagination .dot.active {
+  background: white;
+}
+
+.image-content img {
+  width: 400px;
+  object-fit: contain;
+}
+
+.background-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 4rem;
+}
+
+.logo {
+  font-size: 2rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  background: rgba(255,255,255,0.05);
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+
+nav ul li {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+nav ul li span {
+  opacity: 0.5;
+  margin-right: .3rem;
+}

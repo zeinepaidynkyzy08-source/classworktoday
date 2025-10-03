@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow Condensed', sans-serif;
+  color: #fff;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 4rem;
+}
+
+.logo {
+  font-size: 2rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  background: rgba(255,255,255,0.05);
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+
+nav ul li {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+nav ul li span {
+  opacity: 0.5;
+  margin-right: .3rem;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem;
+}
+
+.content {
+  max-width: 500px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  letter-spacing: 3px;
+  color: #d0d6f9;
+}
+
+h1 {
+  font-family: 'Bellefair', serif;
+  font-size: 8rem;
+  margin: 1rem 0;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #d0d6f9;
+}
+
+.explore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30vh;
+}
+
+.explore a {
+  display: inline-block;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: #fff;
+  color: #000;
+  font-family: 'Bellefair', serif;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  text-align: center;
+  line-height: 200px;
+  transition: all 0.3s ease;
+}
+
+.explore a:hover {
+  box-shadow: 0 0 0 40px rgba(255,255,255,0.1);
+}
+
+.background-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
